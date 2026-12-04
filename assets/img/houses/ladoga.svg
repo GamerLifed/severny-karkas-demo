@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 264 200" role="img" aria-label="Фасад дома «Ладога»">
+<defs><clipPath id="w"><path d="M30 190V104L132 36l102 68v86z"/></clipPath></defs>
+<path d="M30 190V104L132 36l102 68v86z" fill="#CF9A5B"/>
+<path clip-path="url(#w)" d="M0 45H400M0 54H400M0 63H400M0 72H400M0 81H400M0 90H400M0 99H400M0 108H400M0 117H400M0 126H400M0 135H400M0 144H400M0 153H400M0 162H400M0 171H400M0 180H400M0 189H400" stroke="#B8844A" stroke-width="1.2"/>
+<path d="M30 104h6v86h-6zM228 104h6v86h-6z" fill="#A97640"/>
+<path d="M16 106.3L132 29l116 77.3" fill="none" stroke="#2C3336" stroke-width="12"/>
+<rect x="110" y="62" width="44" height="38" fill="#F3F1EC"/><rect x="113" y="65" width="38" height="32" fill="#B9CDD1"/><path d="M132 65v32" stroke="#F3F1EC" stroke-width="2"/>
+<path d="M100 100h64v4h-64z" fill="#7A5432"/><path d="M100 89h64M104 89v11M112 89v11M120 89v11M128 89v11M136 89v11M144 89v11M152 89v11M160 89v11" stroke="#7A5432" stroke-width="2"/>
+<rect x="50" y="122" width="40" height="40" fill="#F3F1EC"/><rect x="53" y="125" width="34" height="34" fill="#B9CDD1"/>
+<rect x="174" y="122" width="40" height="40" fill="#F3F1EC"/><rect x="177" y="125" width="34" height="34" fill="#B9CDD1"/>
+<path d="M70 125v34M53 142h34M194 125v34M177 142h34" stroke="#F3F1EC" stroke-width="2"/>
+<rect x="114" y="116" width="36" height="74" fill="#F3F1EC"/><rect x="117" y="119" width="30" height="71" fill="#B9CDD1"/><path d="M132 119v71" stroke="#F3F1EC" stroke-width="2"/>
+<rect x="26" y="190" width="212" height="7" fill="#7D8784"/>
+</svg>

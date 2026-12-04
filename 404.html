@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Страница не найдена — «Северный каркас»</title>
+<meta name="robots" content="noindex">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="stylesheet" href="assets/css/tokens.css?v=3">
+<link rel="stylesheet" href="assets/css/base.css?v=3">
+<link rel="stylesheet" href="assets/css/components.css?v=3">
+<link rel="stylesheet" href="assets/css/pages/content.css?v=3">
+</head>
+<body>
+<a class="skip-link" href="#main">Перейти к содержанию</a>
+
+<!-- site-header -->
+<header class="site-header on-dark">
+  <div class="container site-header__inner">
+    <a class="logo" href="index.html" aria-label="Северный каркас — на главную">
+      <svg class="logo__mark" viewBox="0 0 30 30" aria-hidden="true"><path d="M3 27V13L15 3l12 10v14" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M9 27V17M15 27V17M21 27V17M3 17h24" stroke="currentColor" stroke-width="2"/></svg>
+      Северный каркас
+    </a>
+    <nav class="site-nav" id="site-nav" aria-label="Разделы сайта">
+      <ul class="site-nav__list">
+        <li><a class="site-nav__link" href="proekty.html">Проекты</a></li>
+        <li><a class="site-nav__link" href="tehnologiya.html">Технология</a></li>
+        <li><a class="site-nav__link" href="obekty.html">Объекты</a></li>
+        <li><a class="site-nav__link" href="ceny.html">Цены</a></li>
+        <li><a class="site-nav__link" href="o-kompanii.html">О компании</a></li>
+        <li><a class="site-nav__link" href="kontakty.html">Контакты</a></li>
+      </ul>
+    </nav>
+    <a class="site-header__phone" href="tel:+74950000000" aria-label="Позвонить: +7 495 000-00-00">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z" fill="currentColor"/></svg>
+      <span>+7 495 000-00-00</span>
+    </a>
+    <a class="btn btn--wood btn--sm site-header__cta" href="ceny.html#calc">Рассчитать дом</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Меню">
+      <svg class="burger__open" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2"/></svg>
+      <svg class="burger__close" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2"/></svg>
+    </button>
+  </div>
+</header>
+<!-- /site-header -->
+
+<!-- Пути относительные: страница работает, когда хостинг отдаёт её для адресов в корне сайта (все страницы сайта лежат в корне). -->
+<main id="main" class="not-found on-dark">
+  <div class="container not-found__grid">
+    <div>
+      <h1>Здесь пока только каркас</h1>
+      <p class="not-found__text">Ошибка 404: такой страницы нет. Возможно, в&nbsp;адресе опечатка или страницу перенесли.</p>
+      <div class="not-found__actions">
+        <a class="btn btn--wood" href="index.html">На&nbsp;главную</a>
+        <a class="btn btn--ghost" href="proekty.html">Проекты домов</a>
+      </div>
+    </div>
+    <figure class="build build--frame" aria-hidden="true">
+<!-- house-svg -->
+        <svg viewBox="0 0 640 460" role="img" aria-label="Каркасный дом по этапам: фундамент, каркас, кровля и окна, фасад и отделка">
+          <defs>
+            <path id="build-tree" d="M30 4l14 30h-7l13 28h-9l15 34H4l15-34h-9l13-28h-7z"/>
+            <pattern id="build-osb" width="36" height="36" patternUnits="userSpaceOnUse">
+              <rect width="36" height="36" fill="#B88A52"/>
+              <path d="M3 5h11v3H3zM20 2h9v2h-9zM8 14h13v3H8zM25 12h8v3h-8zM2 24h9v2H2zM15 22h12v3H15zM6 31h10v3H6zM24 30h9v2h-9z" fill="#A47943"/>
+              <path d="M15 8h6v2h-6zM29 19h5v2h-5zM1 18h5v2H1zM18 33h5v2h-5z" fill="#CFA36B"/>
+            </pattern>
+            <clipPath id="build-wall"><path d="M96 366V246L320 82l224 164v120z"/></clipPath>
+          </defs>
+          <g fill="#18261F">
+            <use href="#build-tree" transform="translate(-14 212) scale(2)"/>
+            <use href="#build-tree" transform="translate(62 308)"/>
+            <use href="#build-tree" transform="translate(540 222) scale(1.9)"/>
+            <use href="#build-tree" transform="translate(500 318) scale(.9)"/>
+          </g>
+          <!-- 1. Фундамент: винтовые сваи и обвязка -->
+          <g data-layer="1">
+            <path d="M107 384h10v68h-10zM211 384h10v68h-10zM315 384h10v68h-10zM419 384h10v68h-10zM523 384h10v68h-10z" fill="#8F9A97"/>
+            <path d="M101 382h22v4h-22zM205 382h22v4h-22zM309 382h22v4h-22zM413 382h22v4h-22zM517 382h22v4h-22z" fill="#8F9A97"/>
+            <rect x="96" y="366" width="448" height="16" fill="#E3C68F"/>
+          </g>
+          <rect x="0" y="404" width="640" height="56" fill="#15221C" opacity=".82"/>
+          <path d="M0 404H640" stroke="#3F5C4F" stroke-width="2"/>
+          <path d="M0 446H640" stroke="#3F5C4F" stroke-width="1.5" stroke-dasharray="6 6"/>
+          <!-- 2. Каркас: стойки с шагом 600 мм, перемычки, стропила -->
+          <g data-layer="2" fill="#E3C68F">
+            <path d="M100 358h440v8H100zM96 234h448v8H96z"/>
+            <path d="M100 242h8v116h-8zM136 242h8v116h-8zM152 242h8v116h-8zM236 242h8v116h-8zM280 242h8v116h-8zM292 242h8v116h-8zM340 242h8v116h-8zM352 242h8v116h-8zM396 242h8v116h-8zM480 242h8v116h-8zM496 242h8v116h-8zM532 242h8v116h-8z"/>
+            <path d="M180 346h8v12h-8zM208 346h8v12h-8zM424 346h8v12h-8zM452 346h8v12h-8zM180 242h8v26h-8zM208 242h8v26h-8zM424 242h8v26h-8zM452 242h8v26h-8zM316 242h8v16h-8z"/>
+            <path d="M152 268h92v10h-92zM396 268h92v10h-92zM292 258h56v10h-56zM152 338h92v8h-92zM396 338h92v8h-92z"/>
+            <path d="M136 211h8v23h-8zM172 184h8v50h-8zM208 157h8v77h-8zM244 131h8v103h-8zM280 104h8v130h-8zM496 211h8v23h-8zM460 184h8v50h-8zM424 157h8v77h-8zM388 131h8v103h-8zM352 104h8v130h-8z"/>
+            <path d="M288 108h64v8h-64zM288 200h64v8h-64zM316 82h8v26h-8zM316 208h8v26h-8zM206 146h228v9H206z"/>
+            <path d="M80 248L320 72l240 176" fill="none" stroke="#E3C68F" stroke-width="12"/>
+          </g>
+          <!-- 3. Закрытый контур: ОСП, кровля, окна, дверь -->
+          <g data-layer="3"><path d="M96 366V246L320 82l224 164v120z" fill="url(#build-osb)"/></g>
+          <!-- 4. Фасад -->
+          <g data-layer="4">
+            <path d="M96 366V246L320 82l224 164v120z" fill="#E2E5DE"/>
+            <path clip-path="url(#build-wall)" d="M90 92H550M90 103H550M90 114H550M90 125H550M90 136H550M90 147H550M90 158H550M90 169H550M90 180H550M90 191H550M90 202H550M90 213H550M90 224H550M90 235H550M90 246H550M90 257H550M90 268H550M90 279H550M90 290H550M90 301H550M90 312H550M90 323H550M90 334H550M90 345H550M90 356H550" stroke="#CBD0C8" stroke-width="1.2"/>
+            <path d="M96 246h8v120h-8zM536 246h8v120h-8z" fill="#C9CEC6"/>
+            <rect x="96" y="366" width="448" height="16" fill="#5E6966"/>
+          </g>
+          <g data-layer="3">
+            <path d="M60 262L320 72l260 190" fill="none" stroke="#56645F" stroke-width="22"/>
+            <path d="M160 280h76v56h-76zM404 280h76v56h-76zM290 118h60v82h-60z" fill="#E9ECE7"/>
+            <path d="M164 284h68v48h-68zM408 284h68v48h-68zM294 122h52v74h-52z" fill="#6F8E93"/>
+            <rect x="300" y="268" width="40" height="90" fill="#7A5432"/>
+            <rect x="306" y="276" width="8" height="60" fill="#6F8E93"/>
+            <circle cx="333" cy="316" r="2.5" fill="#E3C68F"/>
+          </g>
+          <g data-layer="4">
+            <path d="M164 284h68v48h-68zM408 284h68v48h-68zM294 122h52v74h-52zM306 276h8v60h-8z" fill="#F2CD84"/>
+            <path d="M198 284v48M442 284v48M320 122v74M294 158h52" stroke="#E9ECE7" stroke-width="3"/>
+            <path d="M426 106h34v6h-34zM430 112h26v47l-26-19z" fill="#6B7774"/>
+            <path d="M288 382h64v11h-64zM280 393h80v11h-80z" fill="#8F9A97"/>
+            <circle cx="356" cy="282" r="4" fill="#F2CD84"/>
+          </g>
+        </svg>
+<!-- /house-svg -->
+    </figure>
+  </div>
+</main>
+
+<!-- site-footer -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="site-footer__grid">
+      <div>
+        <a class="logo" href="index.html">
+          <svg class="logo__mark" viewBox="0 0 30 30" aria-hidden="true"><path d="M3 27V13L15 3l12 10v14" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M9 27V17M15 27V17M21 27V17M3 17h24" stroke="currentColor" stroke-width="2"/></svg>
+          Северный каркас
+        </a>
+        <p class="site-footer__about">Каркасные дома под ключ в&nbsp;Новой Москве и&nbsp;по&nbsp;Калужскому направлению.</p>
+      </div>
+      <nav aria-label="Разделы сайта в подвале">
+        <p class="site-footer__title">Разделы</p>
+        <ul class="site-footer__list">
+          <li><a href="proekty.html">Проекты домов</a></li>
+          <li><a href="tehnologiya.html">Технология</a></li>
+          <li><a href="obekty.html">Объекты</a></li>
+          <li><a href="ceny.html">Цены и калькулятор</a></li>
+          <li><a href="o-kompanii.html">О компании</a></li>
+          <li><a href="kontakty.html">Контакты</a></li>
+        </ul>
+      </nav>
+      <div>
+        <p class="site-footer__title">Контакты</p>
+        <ul class="site-footer__list">
+          <li><a class="site-footer__phone" href="tel:+74950000000">+7 495 000-00-00</a></li>
+          <li><a href="mailto:info@severny-karkas.example">info@severny-karkas.example</a></li>
+          <li>Троицк, Калужское шоссе, 21-й км</li>
+          <li>Пн–сб, 9:00–20:00</li>
+        </ul>
+      </div>
+      <div>
+        <p class="site-footer__title">Документы</p>
+        <ul class="site-footer__list">
+          <li><a href="legal/privacy.html">Политика обработки персональных данных</a></li>
+          <li><a href="legal/consent.html">Согласие на обработку данных</a></li>
+          <li><a href="legal/cookies.html">Политика cookie</a></li>
+          <li>ООО «Северный каркас», ИНН 0000000000</li>
+        </ul>
+      </div>
+    </div>
+    <div class="site-footer__bottom">
+      <p>© 2016–2026 «Северный каркас»</p>
+      <p><span class="demo-badge">Демо-проект</span> Компания, адреса и&nbsp;отзывы вымышлены.</p>
+    </div>
+  </div>
+</footer>
+
+<div class="mobile-bar">
+  <a class="btn btn--ghost" href="tel:+74950000000">Позвонить</a>
+  <a class="btn btn--wood" href="ceny.html#calc">Рассчитать дом</a>
+</div>
+
+<div class="cookie" data-cookie hidden>
+  <p>Сайт использует cookie, чтобы считать посещения. Подробнее&nbsp;— в&nbsp;<a href="legal/cookies.html">политике cookie</a>.</p>
+  <button class="btn btn--spruce btn--sm" type="button" data-cookie-ok>Понятно</button>
+</div>
+<!-- /site-footer -->
+
+<script src="assets/js/main.js?v=3" defer></script>
+</body>
+</html>

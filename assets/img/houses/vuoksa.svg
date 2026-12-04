@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 150" role="img" aria-label="Фасад дома «Вуокса»">
+<defs><clipPath id="w"><path d="M20 140V66L260 46v94z"/></clipPath></defs>
+<path d="M20 140V66L260 46v94z" fill="#3A4245"/>
+<path clip-path="url(#w)" d="M0 52H400M0 60H400M0 68H400M0 76H400M0 84H400M0 92H400M0 100H400M0 108H400M0 116H400M0 124H400M0 132H400" stroke="#31383B" stroke-width="1.2"/>
+<rect x="150" y="62" width="56" height="78" fill="#CF9A5B"/>
+<path d="M156 62V140M163 62V140M170 62V140M177 62V140M184 62V140M191 62V140M198 62V140" stroke="#B8844A" stroke-width="1.2"/>
+<path d="M10 70L270 48" stroke="#22292B" stroke-width="8"/>
+<rect x="38" y="82" width="84" height="46" fill="#F3F1EC"/><rect x="41" y="85" width="78" height="40" fill="#B9CDD1"/>
+<path d="M67 85v40M93 85v40" stroke="#F3F1EC" stroke-width="2"/>
+<rect x="166" y="86" width="24" height="54" fill="#2C3336"/>
+<rect x="218" y="82" width="32" height="46" fill="#F3F1EC"/><rect x="221" y="85" width="26" height="40" fill="#B9CDD1"/>
+<rect x="16" y="140" width="248" height="7" fill="#7D8784"/>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 250" role="img" aria-label="Фасад дома «Мезень»">
+<defs><clipPath id="w"><path d="M24 168V100L130 30l106 70v68z"/></clipPath></defs>
+<path d="M24 168V100L130 30l106 70v68z" fill="#3A4245"/>
+<path clip-path="url(#w)" d="M32 0V400M40 0V400M48 0V400M56 0V400M64 0V400M72 0V400M80 0V400M88 0V400M96 0V400M104 0V400M112 0V400M120 0V400M128 0V400M136 0V400M144 0V400M152 0V400M160 0V400M168 0V400M176 0V400M184 0V400M192 0V400M200 0V400M208 0V400M216 0V400M224 0V400" stroke="#31383B" stroke-width="1.2"/>
+<rect x="24" y="168" width="212" height="68" fill="#CF9A5B"/>
+<path d="M24 176H236M24 184H236M24 192H236M24 200H236M24 208H236M24 216H236M24 224H236M24 232H236" stroke="#B8844A" stroke-width="1.2"/>
+<rect x="24" y="164" width="212" height="6" fill="#2C3336"/>
+<path d="M10 102L130 22l120 80" fill="none" stroke="#22292B" stroke-width="12"/>
+<rect x="120" y="56" width="20" height="20" fill="#F3F1EC"/><rect x="123" y="59" width="14" height="14" fill="#B9CDD1"/>
+<rect x="46" y="112" width="40" height="40" fill="#F3F1EC"/><rect x="49" y="115" width="34" height="34" fill="#B9CDD1"/><path d="M66 115v34" stroke="#F3F1EC" stroke-width="2"/>
+<rect x="174" y="112" width="40" height="40" fill="#F3F1EC"/><rect x="177" y="115" width="34" height="34" fill="#B9CDD1"/><path d="M194 115v34" stroke="#F3F1EC" stroke-width="2"/>
+<rect x="112" y="104" width="36" height="58" fill="#F3F1EC"/><rect x="115" y="107" width="30" height="55" fill="#B9CDD1"/><path d="M130 107v55" stroke="#F3F1EC" stroke-width="2"/>
+<rect x="96" y="160" width="68" height="5" fill="#7A5432"/><path d="M96 147h68M100 147v13M108 147v13M116 147v13M124 147v13M132 147v13M140 147v13M148 147v13M156 147v13M160 147v13" stroke="#7A5432" stroke-width="2"/>
+<rect x="40" y="184" width="70" height="40" fill="#F3F1EC"/><rect x="43" y="187" width="64" height="34" fill="#B9CDD1"/><path d="M75 187v34" stroke="#F3F1EC" stroke-width="2"/>
+<rect x="142" y="174" width="42" height="5" fill="#2C3336"/><rect x="150" y="180" width="26" height="56" fill="#2C3336"/>
+<rect x="192" y="184" width="30" height="40" fill="#F3F1EC"/><rect x="195" y="187" width="24" height="34" fill="#B9CDD1"/>
+<rect x="20" y="236" width="220" height="7" fill="#7D8784"/>
+</svg>

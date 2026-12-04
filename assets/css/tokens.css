@@ -1,0 +1,48 @@
+/* Дизайн-токены «Северного каркаса»: цвета, шрифт, отступы, радиусы.
+   Весь стиль сайта меняется отсюда. Направление «Этапы»: ель, свежий брус, мембрана. */
+:root {
+  /* Цвета */
+  --color-spruce: #1F3029;        /* тёмная ель: фон тёмных блоков, основной текст */
+  --color-spruce-2: #2A3F36;      /* наведение и подложки на тёмном */
+  --color-spruce-3: #3A4E45;      /* линии на тёмном */
+  --color-spruce-deep: #18261F;   /* подвал */
+  --color-wood: #E3C68F;          /* свежий брус: кнопки на тёмном, каркас, акценты */
+  --color-wood-deep: #7E5E31;     /* брус для текста и линий на светлом (контраст ≥ 4.5) */
+  --color-pine: #EAE3D2;          /* светлая сосна: подложки иллюстраций, блок отзывов */
+  --color-osb: #B88A52;           /* ОСП: иллюстрации */
+  --color-membrane: #F2F3EF;      /* фон страницы */
+  --color-paper: #FFFFFF;         /* карточки */
+  --color-text: #1F3029;
+  --color-muted: #55635C;
+  --color-line: #D5D9D2;
+  --color-line-strong: #A9B3AD;
+  --color-on-dark: #EEF0EA;
+  --color-on-dark-muted: #A9B7AF;
+  --color-ok-bg: #E3EFE5;
+  --color-ok-text: #1E4D2B;
+  --color-error: #A3262A;
+
+  /* Шрифт: Jost (локально, assets/fonts) */
+  --font-base: 'Jost', 'Segoe UI', system-ui, sans-serif;
+
+  /* Размеры текста */
+  --text-xs: 13px;
+  --text-s: 15px;
+  --text-m: 17px;
+  --text-l: 19px;
+  --text-h3: 23px;
+  --text-h2: clamp(28px, 3.4vw, 42px);
+  --text-h1: clamp(34px, 3.9vw, 52px);
+
+  /* Отступы */
+  --space-1: 4px;  --space-2: 8px;  --space-3: 12px; --space-4: 16px;
+  --space-5: 20px; --space-6: 24px; --space-8: 32px; --space-10: 40px;
+  --space-12: 48px; --space-16: 64px; --space-20: 80px; --space-24: 96px;
+
+  /* Радиусы: почти прямые углы — как у пиломатериала */
+  --radius-s: 3px;
+  --radius-m: 4px;
+
+  --container: 1240px;
+  --header-h: 76px;
+}

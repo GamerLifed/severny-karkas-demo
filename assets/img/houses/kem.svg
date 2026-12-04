@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 150" role="img" aria-label="Фасад дома «Кемь»">
+<defs><clipPath id="w"><path d="M26 140V74L100 26l74 48v66z"/></clipPath></defs>
+<path d="M26 140V74L100 26l74 48v66z" fill="#A3262A"/>
+<path clip-path="url(#w)" d="M36 0V400M46 0V400M56 0V400M66 0V400M76 0V400M86 0V400M96 0V400M106 0V400M116 0V400M126 0V400M136 0V400M146 0V400M156 0V400M166 0V400" stroke="#8C1F23" stroke-width="1.2"/>
+<path d="M26 74h5v66h-5zM169 74h5v66h-5z" fill="#F3F1EC"/>
+<path d="M14 75.8L100 20l86 55.8" fill="none" stroke="#2C3336" stroke-width="10"/>
+<rect x="42" y="86" width="30" height="34" fill="#F3F1EC"/><rect x="45" y="89" width="24" height="28" fill="#B9CDD1"/>
+<rect x="128" y="86" width="30" height="34" fill="#F3F1EC"/><rect x="131" y="89" width="24" height="28" fill="#B9CDD1"/>
+<path d="M57 89v28M45 103h24M143 89v28M131 103h24" stroke="#F3F1EC" stroke-width="2"/>
+<rect x="92" y="46" width="16" height="16" fill="#F3F1EC"/><rect x="94.5" y="48.5" width="11" height="11" fill="#B9CDD1"/>
+<rect x="88" y="96" width="24" height="44" fill="#2C3336"/><rect x="92" y="101" width="16" height="12" fill="#B9CDD1" opacity=".6"/>
+<rect x="22" y="140" width="156" height="7" fill="#7D8784"/>
+</svg>

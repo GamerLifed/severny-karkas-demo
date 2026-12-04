@@ -1,0 +1,5 @@
+User-agent: *
+# Демо-сайт: не индексировать. На рабочем сайте заменить на Allow: / и указать домен клиента.
+Disallow: /
+
+Sitemap: https://severny-karkas.example/sitemap.xml

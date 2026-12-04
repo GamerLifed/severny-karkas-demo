@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 212" role="img" aria-label="Фасад дома «Селигер»">
+<defs><clipPath id="w"><path d="M22 200V100L90 30l68 70v100z"/></clipPath></defs>
+<path d="M22 200V100L90 30l68 70v100z" fill="#3A4245"/>
+<path clip-path="url(#w)" d="M30 0V400M38 0V400M46 0V400M54 0V400M62 0V400M70 0V400M78 0V400M86 0V400M94 0V400M102 0V400M110 0V400M118 0V400M126 0V400M134 0V400M142 0V400M150 0V400" stroke="#31383B" stroke-width="1.2"/>
+<path d="M32 118h14v82H32zM134 118h14v82h-14z" fill="#CF9A5B"/>
+<path d="M56 200V108l34-35 34 35v92z" fill="#B9CDD1" stroke="#262C2F" stroke-width="3"/>
+<path d="M60 194v-30l26-27v30z" fill="#D9E5E7" opacity=".7"/>
+<path d="M73 90.5V200M90 73v127M107 90.5V200M56 146h68" stroke="#262C2F" stroke-width="2.5"/>
+<path d="M14 102L90 24l76 78" fill="none" stroke="#22292B" stroke-width="9"/>
+<rect x="20" y="200" width="140" height="7" fill="#7D8784"/>
+</svg>

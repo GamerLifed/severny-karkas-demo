@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 224 250" role="img" aria-label="Фасад дома «Онега»">
+<rect x="22" y="158" width="180" height="82" fill="#3A4245"/>
+<path d="M30 158V240M38 158V240M46 158V240M54 158V240M62 158V240M70 158V240M78 158V240M86 158V240M94 158V240M102 158V240M110 158V240M118 158V240M126 158V240M134 158V240M142 158V240M150 158V240M158 158V240M166 158V240M174 158V240M182 158V240M190 158V240" stroke="#31383B" stroke-width="1.2"/>
+<rect x="22" y="78" width="180" height="80" fill="#CF9A5B"/>
+<path d="M30 78V158M38 78V158M46 78V158M54 78V158M62 78V158M70 78V158M78 78V158M86 78V158M94 78V158M102 78V158M110 78V158M118 78V158M126 78V158M134 78V158M142 78V158M150 78V158M158 78V158M166 78V158M174 78V158M182 78V158M190 78V158" stroke="#B8844A" stroke-width="1.2"/>
+<rect x="22" y="154" width="180" height="6" fill="#2C3336"/>
+<path d="M8 80l36-46h136l36 46z" fill="#2C3336"/><rect x="8" y="78" width="208" height="5" fill="#22292B"/>
+<rect x="38" y="96" width="32" height="38" fill="#F3F1EC"/><rect x="41" y="99" width="26" height="32" fill="#B9CDD1"/><path d="M54 99v32" stroke="#F3F1EC" stroke-width="2"/>
+<rect x="96" y="96" width="32" height="38" fill="#F3F1EC"/><rect x="99" y="99" width="26" height="32" fill="#B9CDD1"/><path d="M112 99v32" stroke="#F3F1EC" stroke-width="2"/>
+<rect x="154" y="96" width="32" height="38" fill="#F3F1EC"/><rect x="157" y="99" width="26" height="32" fill="#B9CDD1"/><path d="M170 99v32" stroke="#F3F1EC" stroke-width="2"/>
+<rect x="36" y="176" width="60" height="44" fill="#F3F1EC"/><rect x="39" y="179" width="54" height="38" fill="#B9CDD1"/><path d="M66 179v38" stroke="#F3F1EC" stroke-width="2"/>
+<rect x="118" y="170" width="26" height="70" fill="#CF9A5B"/><circle cx="139" cy="207" r="1.8" fill="#2C3336"/>
+<rect x="158" y="176" width="30" height="44" fill="#F3F1EC"/><rect x="161" y="179" width="24" height="38" fill="#B9CDD1"/>
+<rect x="18" y="240" width="188" height="7" fill="#7D8784"/>
+</svg>

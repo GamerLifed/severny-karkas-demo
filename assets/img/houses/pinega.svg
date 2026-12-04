@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 156" role="img" aria-label="Фасад дома «Пинега»">
+<rect x="20" y="78" width="192" height="68" fill="#CF9A5B"/>
+<path d="M28 78V146M36 78V146M44 78V146M52 78V146M60 78V146M68 78V146M76 78V146M84 78V146M92 78V146M100 78V146M108 78V146M116 78V146M124 78V146M132 78V146M140 78V146M148 78V146M156 78V146M164 78V146M172 78V146M180 78V146M188 78V146M196 78V146M204 78V146" stroke="#B8844A" stroke-width="1.2"/>
+<rect x="212" y="138" width="76" height="8" fill="#9C6B3C"/>
+<path d="M226 82h5v56h-5zM254 82h5v56h-5zM281 82h5v56h-5z" fill="#A97640"/>
+<rect x="212" y="116" width="76" height="3" fill="#A97640"/>
+<path d="M216 119v19M223 119v19M230 119v19M237 119v19M244 119v19M251 119v19M258 119v19M265 119v19M272 119v19M279 119v19M286 119v19" stroke="#A97640" stroke-width="1.5"/>
+<path d="M6 82l44-44h196l48 44z" fill="#2C3336"/><rect x="6" y="80" width="288" height="5" fill="#22292B"/>
+<rect x="36" y="94" width="56" height="32" fill="#F3F1EC"/><rect x="39" y="97" width="50" height="26" fill="#B9CDD1"/>
+<rect x="110" y="94" width="56" height="32" fill="#F3F1EC"/><rect x="113" y="97" width="50" height="26" fill="#B9CDD1"/>
+<path d="M64 97v26M138 97v26" stroke="#F3F1EC" stroke-width="2"/>
+<rect x="180" y="90" width="24" height="56" fill="#2C3336"/>
+<rect x="16" y="146" width="276" height="7" fill="#7D8784"/>
+</svg>
