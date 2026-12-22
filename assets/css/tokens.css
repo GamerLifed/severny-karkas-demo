@@ -1,48 +1,65 @@
-/* Дизайн-токены «Северного каркаса»: цвета, шрифт, отступы, радиусы.
-   Весь стиль сайта меняется отсюда. Направление «Этапы»: ель, свежий брус, мембрана. */
+/* Дизайн-токены «Северного каркаса»: цвета, шрифты, отступы. Весь стиль сайта меняется отсюда.
+   Направление «Вечер на участке» (22.12.2026): страница тёмная, свет даёт фото дома. */
 :root {
-  /* Цвета */
-  --color-spruce: #1F3029;        /* тёмная ель: фон тёмных блоков, основной текст */
-  --color-spruce-2: #2A3F36;      /* наведение и подложки на тёмном */
-  --color-spruce-3: #3A4E45;      /* линии на тёмном */
-  --color-spruce-deep: #18261F;   /* подвал */
-  --color-wood: #E3C68F;          /* свежий брус: кнопки на тёмном, каркас, акценты */
-  --color-wood-deep: #7E5E31;     /* брус для текста и линий на светлом (контраст ≥ 4.5) */
-  --color-pine: #EAE3D2;          /* светлая сосна: подложки иллюстраций, блок отзывов */
-  --color-osb: #B88A52;           /* ОСП: иллюстрации */
-  --color-membrane: #F2F3EF;      /* фон страницы */
-  --color-paper: #FFFFFF;         /* карточки */
-  --color-text: #1F3029;
-  --color-muted: #55635C;
-  --color-line: #D5D9D2;
-  --color-line-strong: #A9B3AD;
-  --color-on-dark: #EEF0EA;
-  --color-on-dark-muted: #A9B7AF;
-  --color-ok-bg: #E3EFE5;
-  --color-ok-text: #1E4D2B;
-  --color-error: #A3262A;
+  /* Фон и линии */
+  --color-bg: #121B19;            /* ночной ельник: страница */
+  --color-surface: #19241F;       /* приподнятые секции, форма заявки, итог калькулятора */
+  --color-surface-2: #212E28;     /* подсветка поверх surface: выбранная колонка, уведомления */
+  --color-bg-deep: #0C1311;       /* подвал */
+  --color-line: #2B3833;          /* разделители */
+  --color-line-strong: #3E4D47;   /* разделители поярче */
+  --color-control: #6A7972;       /* рамки полей, чипов, кнопок выбора (контраст ≥ 3) */
 
-  /* Шрифт: Jost (локально, assets/fonts) */
+  /* Текст */
+  --color-text: #ECEAE3;          /* молочный */
+  --color-muted: #9DA9A3;         /* пояснения (контраст ≥ 4.5 на всех фонах) */
+  --color-placeholder: #84918B;
+  --color-error: #F0A3A0;
+
+  /* Свежий брус: главная кнопка, цены, текущий этап */
+  --color-wood: #E3C68F;
+  --color-wood-2: #EDD7AC;        /* наведение */
+  --color-on-wood: #121B19;       /* текст на брусе */
+
+  /* Этапы стройки: одни цвета в графиках «Объектов» и в платежах калькулятора */
+  --color-stage-1: #8F9A97;
+  --color-stage-2: #E3C68F;
+  --color-stage-3: #B88A52;
+  --color-stage-4: #5F9280;
+
+  /* Шрифты (локально, assets/fonts): Literata — заголовки и крупные цифры, Jost — текст */
+  --font-serif: 'Literata', Georgia, serif;
   --font-base: 'Jost', 'Segoe UI', system-ui, sans-serif;
 
   /* Размеры текста */
-  --text-xs: 13px;
-  --text-s: 15px;
-  --text-m: 17px;
-  --text-l: 19px;
-  --text-h3: 23px;
-  --text-h2: clamp(28px, 3.4vw, 42px);
-  --text-h1: clamp(34px, 3.9vw, 52px);
+  --text-xs: 14px;
+  --text-s: 16px;
+  --text-m: 18px;
+  --text-l: 20px;
+  --text-h3: 24px;
+  --text-h2: clamp(32px, 3.4vw, 54px);
+  --text-h1: clamp(40px, 4.2vw, 68px);
 
   /* Отступы */
   --space-1: 4px;  --space-2: 8px;  --space-3: 12px; --space-4: 16px;
   --space-5: 20px; --space-6: 24px; --space-8: 32px; --space-10: 40px;
-  --space-12: 48px; --space-16: 64px; --space-20: 80px; --space-24: 96px;
+  --space-12: 48px; --space-14: 56px; --space-16: 64px;
+  --section: clamp(72px, 9vw, 128px);
 
-  /* Радиусы: почти прямые углы — как у пиломатериала */
-  --radius-s: 3px;
-  --radius-m: 4px;
+  --radius: 4px;                  /* поля и уведомления; кнопки и чипы — круглые, фото — без скругления */
+  --ease: cubic-bezier(.22, 1, .36, 1);
 
   --container: 1240px;
-  --header-h: 76px;
+  --gutter: 24px;
+  --header-h: 72px;
+}
+
+@media (max-width: 720px) {
+  :root {
+    --gutter: 18px;
+    --header-h: 60px;
+    --text-m: 17px;
+    --text-l: 18px;
+    --text-h1: clamp(32px, 9.1vw, 40px);
+  }
 }

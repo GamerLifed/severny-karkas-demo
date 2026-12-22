@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#121B19">
 <title>Каркасные дома под ключ в Новой Москве — «Северный каркас»</title>
 <meta name="description" content="Строим каркасные дома под ключ за 4 месяца в Новой Москве и по Калужскому направлению. Цена в договоре, оплата по этапам, гарантия 10 лет. Демо-проект.">
 <!-- Демо-проект: закрыт от индексации. На реальном сайте — убрать noindex, добавить canonical и og:url с доменом. -->
@@ -10,13 +11,13 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Каркасные дома под ключ — «Северный каркас»">
 <meta property="og:description" content="Дом за 4 месяца с оплатой по этапам. Цена в договоре, гарантия 10 лет.">
-<meta property="og:image" content="assets/img/og-image.png">
+<meta property="og:image" content="assets/img/og-image.jpg">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
-<link rel="stylesheet" href="assets/css/tokens.css?v=3">
-<link rel="stylesheet" href="assets/css/base.css?v=3">
-<link rel="stylesheet" href="assets/css/components.css?v=3">
-<link rel="stylesheet" href="assets/css/pages/home.css?v=3">
+<link rel="stylesheet" href="assets/css/tokens.css?v=4">
+<link rel="stylesheet" href="assets/css/base.css?v=4">
+<link rel="stylesheet" href="assets/css/components.css?v=4">
+<link rel="stylesheet" href="assets/css/pages/home.css?v=4">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -36,7 +37,7 @@
 <a class="skip-link" href="#main">Перейти к содержанию</a>
 
 <!-- site-header -->
-<header class="site-header on-dark">
+<header class="site-header">
   <div class="container site-header__inner">
     <a class="logo" href="index.html" aria-label="Северный каркас — на главную">
       <svg class="logo__mark" viewBox="0 0 30 30" aria-hidden="true"><path d="M3 27V13L15 3l12 10v14" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M9 27V17M15 27V17M21 27V17M3 17h24" stroke="currentColor" stroke-width="2"/></svg>
@@ -48,14 +49,11 @@
         <li><a class="site-nav__link" href="tehnologiya.html">Технология</a></li>
         <li><a class="site-nav__link" href="obekty.html">Объекты</a></li>
         <li><a class="site-nav__link" href="ceny.html">Цены</a></li>
-        <li><a class="site-nav__link" href="o-kompanii.html">О компании</a></li>
+        <li><a class="site-nav__link" href="o-kompanii.html">О&nbsp;компании</a></li>
         <li><a class="site-nav__link" href="kontakty.html">Контакты</a></li>
       </ul>
     </nav>
-    <a class="site-header__phone" href="tel:+74950000000" aria-label="Позвонить: +7 495 000-00-00">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z" fill="currentColor"/></svg>
-      <span>+7 495 000-00-00</span>
-    </a>
+    <a class="site-header__phone" href="tel:+74950000000">+7 495 000-00-00</a>
     <a class="btn btn--wood btn--sm site-header__cta" href="ceny.html#calc">Рассчитать дом</a>
     <button class="burger" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Меню">
       <svg class="burger__open" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2"/></svg>
@@ -66,256 +64,233 @@
 <!-- /site-header -->
 
 <main id="main">
-  <!-- Первый экран: оффер и дом, который собирается по этапам -->
-  <section class="hero on-dark">
-    <div class="container hero__grid">
-      <div>
-        <h1>Каркасный дом за&nbsp;4&nbsp;месяца с&nbsp;оплатой по&nbsp;этапам</h1>
+  <!-- Первый экран: дом во всю высоту экрана, левый край кадра растворяется в вечере -->
+  <section class="hero">
+    <figure class="hero__photo">
+      <img src="assets/img/photo/ladoga-main-1600.webp" srcset="assets/img/photo/ladoga-main-800.webp 800w, assets/img/photo/ladoga-main-1600.webp 1600w" sizes="(min-width: 961px) 66vw, 100vw" fetchpriority="high" width="1600" height="1067" alt="Дом «Ладога» с мансардой и балконом над входом на участке у ельника">
+      <figcaption class="hero__credit">На&nbsp;фото&nbsp;— <a href="proekt-ladoga.html">«Ладога», 112&nbsp;м²</a>, тёплый контур от&nbsp;4,0&nbsp;млн&nbsp;₽</figcaption>
+    </figure>
+    <div class="container hero__inner">
+      <div class="hero__text">
+        <h1>Каркасный&nbsp;дом за&nbsp;4&nbsp;месяца с&nbsp;оплатой по&nbsp;этапам</h1>
         <p class="hero__lead">Строим под ключ в&nbsp;Новой Москве и&nbsp;по&nbsp;Калужскому направлению. Каждый этап вы принимаете по&nbsp;акту&nbsp;— и&nbsp;только потом оплачиваете следующий. Цена зафиксирована в&nbsp;договоре.</p>
         <div class="hero__actions">
           <a class="btn btn--wood" href="proekty.html">Выбрать проект</a>
-          <a class="btn btn--ghost" href="ceny.html#calc">Рассчитать стоимость</a>
+          <a class="btn btn--line" href="ceny.html#calc">Рассчитать стоимость</a>
         </div>
         <p class="hero__trust">С&nbsp;2016 года построили 146 домов. Гарантия на&nbsp;каркас&nbsp;— 10&nbsp;лет.</p>
       </div>
-
-      <figure class="build" data-build>
-<!-- house-svg -->
-        <svg viewBox="0 0 640 460" role="img" aria-label="Каркасный дом по этапам: фундамент, каркас, кровля и окна, фасад и отделка">
-          <defs>
-            <path id="build-tree" d="M30 4l14 30h-7l13 28h-9l15 34H4l15-34h-9l13-28h-7z"/>
-            <pattern id="build-osb" width="36" height="36" patternUnits="userSpaceOnUse">
-              <rect width="36" height="36" fill="#B88A52"/>
-              <path d="M3 5h11v3H3zM20 2h9v2h-9zM8 14h13v3H8zM25 12h8v3h-8zM2 24h9v2H2zM15 22h12v3H15zM6 31h10v3H6zM24 30h9v2h-9z" fill="#A47943"/>
-              <path d="M15 8h6v2h-6zM29 19h5v2h-5zM1 18h5v2H1zM18 33h5v2h-5z" fill="#CFA36B"/>
-            </pattern>
-            <clipPath id="build-wall"><path d="M96 366V246L320 82l224 164v120z"/></clipPath>
-          </defs>
-          <g fill="#18261F">
-            <use href="#build-tree" transform="translate(-14 212) scale(2)"/>
-            <use href="#build-tree" transform="translate(62 308)"/>
-            <use href="#build-tree" transform="translate(540 222) scale(1.9)"/>
-            <use href="#build-tree" transform="translate(500 318) scale(.9)"/>
-          </g>
-          <!-- 1. Фундамент: винтовые сваи и обвязка -->
-          <g data-layer="1">
-            <path d="M107 384h10v68h-10zM211 384h10v68h-10zM315 384h10v68h-10zM419 384h10v68h-10zM523 384h10v68h-10z" fill="#8F9A97"/>
-            <path d="M101 382h22v4h-22zM205 382h22v4h-22zM309 382h22v4h-22zM413 382h22v4h-22zM517 382h22v4h-22z" fill="#8F9A97"/>
-            <rect x="96" y="366" width="448" height="16" fill="#E3C68F"/>
-          </g>
-          <rect x="0" y="404" width="640" height="56" fill="#15221C" opacity=".82"/>
-          <path d="M0 404H640" stroke="#3F5C4F" stroke-width="2"/>
-          <path d="M0 446H640" stroke="#3F5C4F" stroke-width="1.5" stroke-dasharray="6 6"/>
-          <!-- 2. Каркас: стойки с шагом 600 мм, перемычки, стропила -->
-          <g data-layer="2" fill="#E3C68F">
-            <path d="M100 358h440v8H100zM96 234h448v8H96z"/>
-            <path d="M100 242h8v116h-8zM136 242h8v116h-8zM152 242h8v116h-8zM236 242h8v116h-8zM280 242h8v116h-8zM292 242h8v116h-8zM340 242h8v116h-8zM352 242h8v116h-8zM396 242h8v116h-8zM480 242h8v116h-8zM496 242h8v116h-8zM532 242h8v116h-8z"/>
-            <path d="M180 346h8v12h-8zM208 346h8v12h-8zM424 346h8v12h-8zM452 346h8v12h-8zM180 242h8v26h-8zM208 242h8v26h-8zM424 242h8v26h-8zM452 242h8v26h-8zM316 242h8v16h-8z"/>
-            <path d="M152 268h92v10h-92zM396 268h92v10h-92zM292 258h56v10h-56zM152 338h92v8h-92zM396 338h92v8h-92z"/>
-            <path d="M136 211h8v23h-8zM172 184h8v50h-8zM208 157h8v77h-8zM244 131h8v103h-8zM280 104h8v130h-8zM496 211h8v23h-8zM460 184h8v50h-8zM424 157h8v77h-8zM388 131h8v103h-8zM352 104h8v130h-8z"/>
-            <path d="M288 108h64v8h-64zM288 200h64v8h-64zM316 82h8v26h-8zM316 208h8v26h-8zM206 146h228v9H206z"/>
-            <path d="M80 248L320 72l240 176" fill="none" stroke="#E3C68F" stroke-width="12"/>
-          </g>
-          <!-- 3. Закрытый контур: ОСП, кровля, окна, дверь -->
-          <g data-layer="3"><path d="M96 366V246L320 82l224 164v120z" fill="url(#build-osb)"/></g>
-          <!-- 4. Фасад -->
-          <g data-layer="4">
-            <path d="M96 366V246L320 82l224 164v120z" fill="#E2E5DE"/>
-            <path clip-path="url(#build-wall)" d="M90 92H550M90 103H550M90 114H550M90 125H550M90 136H550M90 147H550M90 158H550M90 169H550M90 180H550M90 191H550M90 202H550M90 213H550M90 224H550M90 235H550M90 246H550M90 257H550M90 268H550M90 279H550M90 290H550M90 301H550M90 312H550M90 323H550M90 334H550M90 345H550M90 356H550" stroke="#CBD0C8" stroke-width="1.2"/>
-            <path d="M96 246h8v120h-8zM536 246h8v120h-8z" fill="#C9CEC6"/>
-            <rect x="96" y="366" width="448" height="16" fill="#5E6966"/>
-          </g>
-          <g data-layer="3">
-            <path d="M60 262L320 72l260 190" fill="none" stroke="#56645F" stroke-width="22"/>
-            <path d="M160 280h76v56h-76zM404 280h76v56h-76zM290 118h60v82h-60z" fill="#E9ECE7"/>
-            <path d="M164 284h68v48h-68zM408 284h68v48h-68zM294 122h52v74h-52z" fill="#6F8E93"/>
-            <rect x="300" y="268" width="40" height="90" fill="#7A5432"/>
-            <rect x="306" y="276" width="8" height="60" fill="#6F8E93"/>
-            <circle cx="333" cy="316" r="2.5" fill="#E3C68F"/>
-          </g>
-          <g data-layer="4">
-            <path d="M164 284h68v48h-68zM408 284h68v48h-68zM294 122h52v74h-52zM306 276h8v60h-8z" fill="#F2CD84"/>
-            <path d="M198 284v48M442 284v48M320 122v74M294 158h52" stroke="#E9ECE7" stroke-width="3"/>
-            <path d="M426 106h34v6h-34zM430 112h26v47l-26-19z" fill="#6B7774"/>
-            <path d="M288 382h64v11h-64zM280 393h80v11h-80z" fill="#8F9A97"/>
-            <circle cx="356" cy="282" r="4" fill="#F2CD84"/>
-          </g>
-        </svg>
-<!-- /house-svg -->
-        <ol class="build__stages">
-          <li><button class="build__stage" type="button" aria-pressed="false" data-note="&lt;b&gt;Фундамент, 2 недели.&lt;/b&gt; Винтовые сваи 108 мм ниже глубины промерзания, обвязка из бруса 150×150. Оплата 15% — при подписании договора."><span class="build__stage-num">Этап 1</span><span class="build__stage-name">Фундамент</span><span class="build__stage-meta">2 недели, 15%</span></button></li>
-          <li><button class="build__stage" type="button" aria-pressed="false" data-note="&lt;b&gt;Каркас, 3 недели.&lt;/b&gt; Стойки 45×145 камерной сушки с шагом 600 мм, перекрытия и стропила — из нашего домокомплекта. Оплата 35% — после акта по фундаменту."><span class="build__stage-num">Этап 2</span><span class="build__stage-name">Каркас</span><span class="build__stage-meta">3 недели, 35%</span></button></li>
-          <li><button class="build__stage" type="button" aria-pressed="false" data-note="&lt;b&gt;Кровля и окна, 3 недели.&lt;/b&gt; Утепление 200 мм, мембраны, кровля, окна и входная дверь — дом закрыт от непогоды. Оплата 25% — после акта по каркасу."><span class="build__stage-num">Этап 3</span><span class="build__stage-name">Кровля и окна</span><span class="build__stage-meta">3 недели, 25%</span></button></li>
-          <li><button class="build__stage" type="button" aria-pressed="false" data-note="&lt;b&gt;Фасад и отделка, 6 недель.&lt;/b&gt; Фасад, инженерия и отделка по выбранной комплектации. Сдаём с ключами, документами и гарантией 10 лет. Оплата 25% — после акта по кровле и окнам."><span class="build__stage-num">Этап 4</span><span class="build__stage-name">Фасад и отделка</span><span class="build__stage-meta">6 недель, 25%</span></button></li>
-        </ol>
-        <p class="build__note"></p>
-      </figure>
     </div>
   </section>
 
-  <!-- Проекты -->
+  <!-- Дом по этапам: кадр закреплён, при прокрутке дом растёт от свай до фасада -->
+  <section class="section section--line" aria-labelledby="stages-title" data-stages>
+    <div class="container">
+      <div class="section-head">
+        <h2 id="stages-title">14 недель от&nbsp;свай до&nbsp;ключей</h2>
+        <p class="section-head__text">Четыре этапа, после каждого&nbsp;— акт приёмки. Принимаете сами или со&nbsp;своим технадзором, и&nbsp;только после подписи платите за&nbsp;следующий этап.</p>
+      </div>
+      <div class="film__grid">
+        <div class="film__frame" data-frame>
+          <div class="film__photo">
+            <img class="is-on" data-stage="1" src="assets/img/photo/ladoga-1-1600.webp" srcset="assets/img/photo/ladoga-1-800.webp 800w, assets/img/photo/ladoga-1-1600.webp 1600w" sizes="(min-width: 961px) 60vw, 100vw" width="1600" height="1067" alt="Этап 1: винтовые сваи и обвязка из бруса на участке">
+            <img data-stage="2" src="assets/img/photo/ladoga-2-1600.webp" srcset="assets/img/photo/ladoga-2-800.webp 800w, assets/img/photo/ladoga-2-1600.webp 1600w" sizes="(min-width: 961px) 60vw, 100vw" width="1600" height="1067" alt="Этап 2: каркас дома и стропила" loading="lazy">
+            <img data-stage="3" src="assets/img/photo/ladoga-3-1600.webp" srcset="assets/img/photo/ladoga-3-800.webp 800w, assets/img/photo/ladoga-3-1600.webp 1600w" sizes="(min-width: 961px) 60vw, 100vw" width="1600" height="1067" alt="Этап 3: стены закрыты плитой, кровля, окна и входная дверь" loading="lazy">
+            <img data-stage="4" src="assets/img/photo/ladoga-main-1600.webp" srcset="assets/img/photo/ladoga-main-800.webp 800w, assets/img/photo/ladoga-main-1600.webp 1600w" sizes="(min-width: 961px) 60vw, 100vw" width="1600" height="1067" alt="Этап 4: готовый дом с фасадом, балконом и крыльцом" loading="lazy">
+          </div>
+          <div class="film__bar" aria-hidden="true">
+            <span class="film__seg" data-stage="1"></span>
+            <span class="film__seg" data-stage="2"></span>
+            <span class="film__seg" data-stage="3"></span>
+            <span class="film__seg" data-stage="4"></span>
+          </div>
+          <ol class="film__chapters" aria-label="Этапы стройки">
+            <li><button class="film__chapter" type="button" data-stage="1" aria-pressed="true">Фундамент</button></li>
+            <li><button class="film__chapter" type="button" data-stage="2" aria-pressed="false">Каркас</button></li>
+            <li><button class="film__chapter" type="button" data-stage="3" aria-pressed="false">Кровля и&nbsp;окна</button></li>
+            <li><button class="film__chapter" type="button" data-stage="4" aria-pressed="false">Фасад и&nbsp;отделка</button></li>
+          </ol>
+        </div>
+
+        <ol class="film__steps">
+          <li class="step is-on" data-stage="1" data-step="1">
+            <p class="step__weeks">Недели <span class="step__num">1–2</span></p>
+            <h3 class="step__title">Фундамент</h3>
+            <p class="step__text">Винтовые сваи 108&nbsp;мм ниже глубины промерзания, обвязка из&nbsp;бруса 150×150.</p>
+            <p class="step__pay"><b>15%</b> при подписании договора</p>
+          </li>
+          <li class="step" data-stage="2" data-step="2">
+            <p class="step__weeks">Недели <span class="step__num">3–5</span></p>
+            <h3 class="step__title">Каркас</h3>
+            <p class="step__text">Стойки 45×145 камерной сушки с&nbsp;шагом 600&nbsp;мм, перекрытия и&nbsp;стропила&nbsp;— из&nbsp;нашего домокомплекта.</p>
+            <p class="step__pay"><b>35%</b> после акта по&nbsp;фундаменту</p>
+          </li>
+          <li class="step" data-stage="3" data-step="3">
+            <p class="step__weeks">Недели <span class="step__num">6–8</span></p>
+            <h3 class="step__title">Кровля и&nbsp;окна</h3>
+            <p class="step__text">Утепление 200&nbsp;мм, мембраны, кровля, окна и&nbsp;входная дверь&nbsp;— дом закрыт от&nbsp;непогоды.</p>
+            <p class="step__pay"><b>25%</b> после акта по&nbsp;каркасу</p>
+          </li>
+          <li class="step" data-stage="4" data-step="4">
+            <p class="step__weeks">Недели <span class="step__num">9–14</span></p>
+            <h3 class="step__title">Фасад и&nbsp;отделка</h3>
+            <p class="step__text">Фасад, инженерия и&nbsp;отделка по&nbsp;выбранной комплектации. Сдаём с&nbsp;ключами, документами и&nbsp;гарантией 10&nbsp;лет.</p>
+            <p class="step__pay"><b>25%</b> после акта по&nbsp;кровле и&nbsp;окнам</p>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- Популярные проекты -->
   <section class="section" aria-labelledby="projects-title">
     <div class="container">
       <div class="section-head">
         <h2 id="projects-title">Восемь проектов от&nbsp;64 до&nbsp;173&nbsp;м²</h2>
-        <p class="section-head__text">Цена в&nbsp;карточке&nbsp;— за&nbsp;тёплый контур вместе с&nbsp;фундаментом. Любой проект можно изменить: перенести стены, добавить террасу или второй санузел.</p>
+        <p class="section-head__text">Цена&nbsp;— за&nbsp;тёплый контур вместе с&nbsp;фундаментом. Любой проект можно изменить: перенести стены, добавить террасу или второй санузел.</p>
       </div>
       <div class="project-grid">
 <!-- home-projects -->
         <article class="project-card" data-area="112" data-floors="1.5" data-price="4032000" data-popular="1">
-          <div class="project-card__pic"><img src="assets/img/houses/ladoga.svg" alt="Фасад дома «Ладога»" width="264" height="200" loading="lazy"></div>
-          <div class="project-card__body">
+          <div class="photo"><img src="assets/img/photo/ladoga-main-1600.webp" srcset="assets/img/photo/ladoga-main-800.webp 800w, assets/img/photo/ladoga-main-1600.webp 1600w" sizes="(min-width: 961px) 400px, (min-width: 721px) 50vw, 100vw" width="1600" height="1067" alt="Дом «Ладога», 112 м²" loading="lazy"></div>
+          <div class="project-card__head">
             <h3 class="project-card__title"><a href="proekt-ladoga.html">Ладога</a></h3>
-            <p class="project-card__lead">Дом с мансардой и балконом: спальня внизу, две наверху</p>
-            <dl class="specs">
-              <div><dt>Площадь</dt><dd>112 м²</dd></div>
-              <div><dt>Размер</dt><dd>10 × 7 м</dd></div>
-              <div><dt>Этажей</dt><dd>1,5 (мансарда)</dd></div>
-              <div><dt>Спален</dt><dd>3</dd></div>
-            </dl>
-            <div class="project-card__foot">
-              <p class="price">от 4,0 млн ₽<span class="price__note">тёплый контур</span></p>
-              <span class="btn btn--ghost btn--sm project-card__more" aria-hidden="true">Смотреть проект</span>
-            </div>
+            <p class="project-card__price">от 4,0 млн ₽</p>
           </div>
+          <p class="project-card__lead">Дом с мансардой и балконом: спальня внизу, две наверху</p>
+          <dl class="specs">
+            <div><dt>Площадь</dt><dd>112 м²</dd></div>
+            <div><dt>Размер</dt><dd>10 × 7 м</dd></div>
+            <div><dt>Этажей</dt><dd>1,5</dd></div>
+            <div><dt>Спален</dt><dd>3</dd></div>
+          </dl>
         </article>
         <article class="project-card" data-area="124" data-floors="1.5" data-price="4464000" data-popular="2">
-          <div class="project-card__pic"><img class="is-tall" src="assets/img/houses/seliger.svg" alt="Фасад дома «Селигер»" width="180" height="212" loading="lazy"></div>
-          <div class="project-card__body">
+          <div class="photo"><img src="assets/img/photo/seliger-main-1600.webp" srcset="assets/img/photo/seliger-main-800.webp 800w, assets/img/photo/seliger-main-1600.webp 1600w" sizes="(min-width: 961px) 400px, (min-width: 721px) 50vw, 100vw" width="1600" height="1067" alt="Дом «Селигер», 124 м²" loading="lazy"></div>
+          <div class="project-card__head">
             <h3 class="project-card__title"><a href="proekt-seliger.html">Селигер</a></h3>
-            <p class="project-card__lead">Барнхаус с панорамным остеклением и вторым светом</p>
-            <dl class="specs">
-              <div><dt>Площадь</dt><dd>124 м²</dd></div>
-              <div><dt>Размер</dt><dd>8 × 12 м</dd></div>
-              <div><dt>Этажей</dt><dd>1,5 (второй свет)</dd></div>
-              <div><dt>Спален</dt><dd>3</dd></div>
-            </dl>
-            <div class="project-card__foot">
-              <p class="price">от 4,5 млн ₽<span class="price__note">тёплый контур</span></p>
-              <span class="btn btn--ghost btn--sm project-card__more" aria-hidden="true">Смотреть проект</span>
-            </div>
+            <p class="project-card__price">от 4,5 млн ₽</p>
           </div>
+          <p class="project-card__lead">Барнхаус с панорамным остеклением и вторым светом</p>
+          <dl class="specs">
+            <div><dt>Площадь</dt><dd>124 м²</dd></div>
+            <div><dt>Размер</dt><dd>8 × 12 м</dd></div>
+            <div><dt>Этажей</dt><dd>1,5</dd></div>
+            <div><dt>Спален</dt><dd>3</dd></div>
+          </dl>
         </article>
         <article class="project-card" data-area="99" data-floors="1" data-price="3564000" data-popular="3">
-          <div class="project-card__pic"><img class="is-wide" src="assets/img/houses/pinega.svg" alt="Фасад дома «Пинега»" width="300" height="156" loading="lazy"></div>
-          <div class="project-card__body">
+          <div class="photo"><img src="assets/img/photo/pinega-main-1600.webp" srcset="assets/img/photo/pinega-main-800.webp 800w, assets/img/photo/pinega-main-1600.webp 1600w" sizes="(min-width: 961px) 400px, (min-width: 721px) 50vw, 100vw" width="1600" height="1067" alt="Дом «Пинега», 99 м²" loading="lazy"></div>
+          <div class="project-card__head">
             <h3 class="project-card__title"><a href="proekt-pinega.html">Пинега</a></h3>
-            <p class="project-card__lead">Одноэтажный дом с террасой и двумя санузлами</p>
-            <dl class="specs">
-              <div><dt>Площадь</dt><dd>99 м²</dd></div>
-              <div><dt>Размер</dt><dd>9 × 14 м</dd></div>
-              <div><dt>Этажей</dt><dd>1</dd></div>
-              <div><dt>Спален</dt><dd>3</dd></div>
-            </dl>
-            <div class="project-card__foot">
-              <p class="price">от 3,6 млн ₽<span class="price__note">тёплый контур</span></p>
-              <span class="btn btn--ghost btn--sm project-card__more" aria-hidden="true">Смотреть проект</span>
-            </div>
+            <p class="project-card__price">от 3,6 млн ₽</p>
           </div>
+          <p class="project-card__lead">Одноэтажный дом с террасой и двумя санузлами</p>
+          <dl class="specs">
+            <div><dt>Площадь</dt><dd>99 м²</dd></div>
+            <div><dt>Размер</dt><dd>9 × 14 м</dd></div>
+            <div><dt>Этажей</dt><dd>1</dd></div>
+            <div><dt>Спален</dt><dd>3</dd></div>
+          </dl>
         </article>
 <!-- /home-projects -->
       </div>
       <div class="projects-more">
         <p>Есть свой проект или эскиз? Посчитаем его за&nbsp;2&nbsp;рабочих дня&nbsp;— бесплатно.</p>
         <div class="projects-more__actions">
-          <a class="btn btn--spruce" href="proekty.html">Все 8 проектов</a>
-          <a class="btn btn--ghost" href="#order" data-topic="svoy">Отправить свой проект</a>
+          <a class="btn btn--wood" href="proekty.html">Все 8 проектов</a>
+          <a class="btn btn--line" href="#order" data-topic="svoy">Отправить свой проект</a>
         </div>
       </div>
     </div>
   </section>
 
   <!-- Обещания в договоре -->
-  <section class="section on-dark" aria-labelledby="contract-title">
+  <section class="section section--raised" aria-labelledby="contract-title">
     <div class="container contract">
       <div class="contract__intro">
         <h2 id="contract-title">Обещания&nbsp;— в&nbsp;договоре, а&nbsp;не&nbsp;только на&nbsp;сайте</h2>
         <p class="section-head__text">Эти пункты есть в&nbsp;каждом нашем договоре. Пришлём образец до&nbsp;встречи&nbsp;— проверьте его сами или с&nbsp;юристом.</p>
-        <a class="btn btn--wood" href="#order" data-topic="dogovor">Получить образец договора</a>
+        <a class="btn btn--line" href="#order" data-topic="dogovor">Получить образец договора</a>
       </div>
-      <div class="contract-sheet">
-        <p class="contract-sheet__title">Договор строительного подряда</p>
-        <p class="contract-sheet__sub">Выдержки из&nbsp;образца</p>
-        <ol class="contract-sheet__list">
-          <li class="clause"><span class="clause__num">2.1</span><p><b>Цена фиксирована.</b> Стоимость дома по&nbsp;смете не&nbsp;меняется до&nbsp;конца стройки, даже если подорожают материалы.</p></li>
-          <li class="clause"><span class="clause__num">3.4</span><p><b>Оплата после приёмки.</b> Платёж за&nbsp;следующий этап&nbsp;— только после того, как вы подписали акт по&nbsp;предыдущему.</p></li>
-          <li class="clause"><span class="clause__num">4.2</span><p><b>Срок&nbsp;— 14 недель.</b> За&nbsp;каждый день просрочки по&nbsp;нашей вине платим 0,1% от&nbsp;цены этапа.</p></li>
-          <li class="clause"><span class="clause__num">5.3</span><p><b>Стройка на&nbsp;виду.</b> Фотоотчёт каждую неделю. На&nbsp;любую приёмку можно пригласить своего технадзора.</p></li>
-          <li class="clause"><span class="clause__num">7.1</span><p><b>Гарантия.</b> Каркас и&nbsp;фундамент&nbsp;— 10 лет, кровля и&nbsp;окна&nbsp;— 5 лет, отделка&nbsp;— 2 года.</p></li>
-        </ol>
-        <div class="contract-sheet__sign"><span>Подрядчик: ООО «Северный каркас»</span><span>Заказчик</span></div>
-      </div>
+      <ol class="clauses">
+        <li class="clause"><span class="clause__num">2.1</span><p><b>Цена фиксирована.</b> Стоимость дома по&nbsp;смете не&nbsp;меняется до&nbsp;конца стройки, даже если подорожают материалы.</p></li>
+        <li class="clause"><span class="clause__num">3.4</span><p><b>Оплата после приёмки.</b> Платёж за&nbsp;следующий этап&nbsp;— только после того, как вы подписали акт по&nbsp;предыдущему.</p></li>
+        <li class="clause"><span class="clause__num">4.2</span><p><b>Срок&nbsp;— 14 недель.</b> За&nbsp;каждый день просрочки по&nbsp;нашей вине платим 0,1% от&nbsp;цены этапа.</p></li>
+        <li class="clause"><span class="clause__num">5.3</span><p><b>Стройка на&nbsp;виду.</b> Фотоотчёт каждую неделю. На&nbsp;любую приёмку можно пригласить своего технадзора.</p></li>
+        <li class="clause"><span class="clause__num">7.1</span><p><b>Гарантия.</b> Каркас и&nbsp;фундамент&nbsp;— 10 лет, кровля и&nbsp;окна&nbsp;— 5 лет, отделка&nbsp;— 2 года.</p></li>
+      </ol>
     </div>
   </section>
 
-  <!-- Объекты -->
+  <!-- Объекты: один большой кадр и два поменьше -->
   <section class="section" aria-labelledby="cases-title">
     <div class="container">
       <div class="section-head">
         <h2 id="cases-title">146 домов с&nbsp;2016&nbsp;года</h2>
         <p class="section-head__text">Владельцы этих домов согласились показать их&nbsp;вживую&nbsp;— адреса дадим на&nbsp;встрече.</p>
       </div>
-      <div class="cases">
 <!-- home-cases -->
-        <article class="case">
-          <div class="case__pic"><span class="case__place">Пыхчево, Новая Москва</span><img src="assets/img/houses/ladoga.svg" alt="Дом «Ладога» в Пыхчево" width="264" height="200" loading="lazy"></div>
+        <article class="case case--lead">
+          <div class="photo"><img src="assets/img/photo/ladoga-34-1600.webp" srcset="assets/img/photo/ladoga-34-800.webp 800w, assets/img/photo/ladoga-34-1600.webp 1600w" sizes="(min-width: 961px) 700px, 100vw" width="1600" height="1067" alt="Дом «Ладога» в Пыхчево" loading="lazy"></div>
           <div class="case__body">
+            <p class="case__place">Пыхчево, Новая Москва</p>
             <h3 class="case__title">«Ладога» для семьи с двумя детьми</h3>
-            <ul class="case__meta"><li>112 м²</li><li>13 недель</li><li>сдан в августе 2026</li></ul>
+            <p class="case__meta">112 м², 13 недель, сдан в августе 2026</p>
             <dl class="case__story">
-              <div><dt>Задача</dt><dd>Участок с уклоном 1,5 м, заехать нужно было до 1 сентября.</dd></div>
-              <div><dt>Решение</dt><dd>Сваи разной длины вместо подпорной стенки — без земляных работ и простоя.</dd></div>
+              <div><dt>Задача</dt><dd>К участку не проехать крану, а заехать нужно было до 1 сентября.</dd></div>
+              <div><dt>Решение</dt><dd>Домокомплект подвезли небольшими машинами, каркас собрали вручную — без крана и простоя.</dd></div>
               <div><dt>Итог</dt><dd>Сдали за 13 недель вместо 14 — семья заехала 27 августа.</dd></div>
             </dl>
-            
           </div>
         </article>
+        <div class="cases-pair">
         <article class="case">
-          <div class="case__pic"><span class="case__place">Белоусово, Калужская область</span><img class="is-wide" src="assets/img/houses/pinega.svg" alt="Дом «Пинега» в Белоусово" width="300" height="156" loading="lazy"></div>
+          <div class="photo"><img src="assets/img/photo/pinega-34-1600.webp" srcset="assets/img/photo/pinega-34-800.webp 800w, assets/img/photo/pinega-34-1600.webp 1600w" sizes="(min-width: 721px) 600px, 100vw" width="1600" height="1067" alt="Дом «Пинега» в Белоусово" loading="lazy"></div>
           <div class="case__body">
+            <p class="case__place">Белоусово, Калужская область</p>
             <h3 class="case__title">«Пинега» для пожилых родителей</h3>
-            <ul class="case__meta"><li>99 м²</li><li>12 недель</li><li>сдан в мае 2026</li></ul>
+            <p class="case__meta">99 м², 12 недель, сдан в мае 2026</p>
             <dl class="case__story">
-              <div><dt>Задача</dt><dd>Всё на одном этаже, без порогов и ступенек.</dd></div>
-              <div><dt>Решение</dt><dd>Двери по 90 см, душ без поддона, пандус вместо крыльца — без доплаты.</dd></div>
+              <div><dt>Задача</dt><dd>Всё на одном этаже, без лестниц и порогов.</dd></div>
+              <div><dt>Решение</dt><dd>Двери по 90 см, полы в один уровень, душ без поддона. Всё без доплаты.</dd></div>
               <div><dt>Итог</dt><dd>Сдали точно в срок. Родители живут в доме круглый год.</dd></div>
             </dl>
-            
           </div>
         </article>
         <article class="case">
-          <div class="case__pic"><span class="case__place">Вороново, Новая Москва</span><img class="is-tall" src="assets/img/houses/seliger.svg" alt="Дом «Селигер» в Вороново" width="180" height="212" loading="lazy"></div>
+          <div class="photo"><img src="assets/img/photo/seliger-34-1600.webp" srcset="assets/img/photo/seliger-34-800.webp 800w, assets/img/photo/seliger-34-1600.webp 1600w" sizes="(min-width: 721px) 600px, 100vw" width="1600" height="1067" alt="Дом «Селигер» в Вороново" loading="lazy"></div>
           <div class="case__body">
+            <p class="case__place">Вороново, Новая Москва</p>
             <h3 class="case__title">«Селигер» с панорамным остеклением</h3>
-            <ul class="case__meta"><li>124 м²</li><li>15 недель</li><li>сдан в мае 2025</li></ul>
+            <p class="case__meta">124 м², 15 недель, сдан в мае 2025</p>
             <dl class="case__story">
               <div><dt>Задача</dt><dd>Стеклянный фасад во всю высоту — и чтобы зимой у окон не дуло.</dd></div>
               <div><dt>Решение</dt><dd>Тёплый монтаж окон и 250 мм утеплителя в стене с остеклением.</dd></div>
               <div><dt>Итог</dt><dd>Владелец пишет: в январе отопление на газе обходится в 4 300 ₽.</dd></div>
             </dl>
-            
           </div>
         </article>
+        </div>
 <!-- /home-cases -->
-      </div>
       <p class="section-foot"><a class="text-link" href="obekty.html">Все объекты и&nbsp;графики стройки</a></p>
     </div>
   </section>
 
   <!-- Как работаем -->
-  <section class="section section--paper" aria-labelledby="process-title">
+  <section class="section section--raised" aria-labelledby="process-title">
     <div class="container">
       <div class="section-head">
         <h2 id="process-title">От&nbsp;звонка до&nbsp;ключей&nbsp;— пять шагов</h2>
       </div>
       <ol class="process">
-        <li class="process__step"><h3 class="process__title">Заявка</h3><p class="process__text">Перезваниваем, уточняем участок, состав семьи и&nbsp;бюджет.</p><span class="process__time">в течение часа</span></li>
-        <li class="process__step"><h3 class="process__title">Выезд на&nbsp;участок</h3><p class="process__text">Смотрим грунт, уклон, подъезд для техники и&nbsp;где проходят сети.</p><span class="process__time">бесплатно</span></li>
-        <li class="process__step"><h3 class="process__title">Смета и&nbsp;договор</h3><p class="process__text">Считаем дом под ваш участок и&nbsp;фиксируем цену в&nbsp;договоре.</p><span class="process__time">2 рабочих дня</span></li>
-        <li class="process__step"><h3 class="process__title">Стройка по&nbsp;этапам</h3><p class="process__text">Четыре этапа, акт после каждого, фотоотчёт по&nbsp;пятницам.</p><span class="process__time">14 недель</span></li>
-        <li class="process__step"><h3 class="process__title">Ключи и&nbsp;гарантия</h3><p class="process__text">Отдаём ключи, техплан для регистрации дома и&nbsp;гарантийный паспорт.</p><span class="process__time">до 10 лет гарантии</span></li>
+        <li class="process__step"><h3 class="process__title">Заявка</h3><p class="process__text">Перезваниваем, уточняем участок, состав семьи и&nbsp;бюджет.</p><p class="process__time">в&nbsp;течение часа</p></li>
+        <li class="process__step"><h3 class="process__title">Выезд на&nbsp;участок</h3><p class="process__text">Смотрим грунт, уклон, подъезд для техники и&nbsp;где проходят сети.</p><p class="process__time">бесплатно</p></li>
+        <li class="process__step"><h3 class="process__title">Смета и&nbsp;договор</h3><p class="process__text">Считаем дом под ваш участок и&nbsp;фиксируем цену в&nbsp;договоре.</p><p class="process__time">2 рабочих дня</p></li>
+        <li class="process__step"><h3 class="process__title">Стройка по&nbsp;этапам</h3><p class="process__text">Четыре этапа, акт после каждого, фотоотчёт по&nbsp;пятницам.</p><p class="process__time">14 недель</p></li>
+        <li class="process__step"><h3 class="process__title">Ключи и&nbsp;гарантия</h3><p class="process__text">Отдаём ключи, техплан для регистрации дома и&nbsp;гарантийный паспорт.</p><p class="process__time">до&nbsp;10 лет гарантии</p></li>
       </ol>
-      <p class="section-foot"><a class="btn btn--spruce" href="#order" data-topic="vyezd">Записаться на&nbsp;выезд</a></p>
+      <p class="section-foot"><a class="btn btn--wood" href="#order" data-topic="vyezd">Записаться на&nbsp;выезд</a></p>
     </div>
   </section>
 
@@ -323,14 +298,14 @@
   <section class="section" aria-labelledby="prices-title">
     <div class="container">
       <div class="section-head">
-        <h2 id="prices-title">Три комплектации&nbsp;— цена за&nbsp;квадратный метр</h2>
+        <h2 id="prices-title">Три комплектации&nbsp;— цена за&nbsp;м²</h2>
         <p class="section-head__text">В&nbsp;цену входят фундамент, доставка домокомплекта и&nbsp;работа. Точную сумму для вашего участка зафиксируем в&nbsp;смете.</p>
       </div>
       <div class="packages">
         <article class="package">
           <h3 class="package__name">Тёплый контур</h3>
           <p class="package__for">Отделку делаете сами или позже</p>
-          <p class="package__price">36 000 ₽ <small>за м²</small></p>
+          <p class="package__price">36&nbsp;000&nbsp;₽ <small>за&nbsp;м²</small></p>
           <ul class="package__list">
             <li>Винтовые сваи и&nbsp;обвязка</li>
             <li>Каркас, утепление 200&nbsp;мм, мембраны</li>
@@ -340,10 +315,9 @@
           </ul>
         </article>
         <article class="package package--accent">
-          <span class="package__badge">Выбирают чаще всего</span>
           <h3 class="package__name">Под чистовую</h3>
-          <p class="package__for">Остаётся покрасить стены и&nbsp;завезти мебель</p>
-          <p class="package__price">49 000 ₽ <small>за м²</small></p>
+          <p class="package__for">Остаётся покрасить стены и&nbsp;завезти мебель. Выбирают чаще всего</p>
+          <p class="package__price">49&nbsp;000&nbsp;₽ <small>за&nbsp;м²</small></p>
           <ul class="package__list">
             <li>Всё из&nbsp;тёплого контура</li>
             <li>Электрика и&nbsp;щит</li>
@@ -355,7 +329,7 @@
         <article class="package">
           <h3 class="package__name">Под ключ</h3>
           <p class="package__for">Заезжаете с&nbsp;чемоданами</p>
-          <p class="package__price">62 000 ₽ <small>за м²</small></p>
+          <p class="package__price">62&nbsp;000&nbsp;₽ <small>за&nbsp;м²</small></p>
           <ul class="package__list">
             <li>Всё из&nbsp;комплектации «под чистовую»</li>
             <li>Чистовая отделка стен и&nbsp;полов</li>
@@ -367,13 +341,13 @@
       </div>
       <div class="packages-example">
         <p>Например, «Ладога» 112&nbsp;м² под ключ&nbsp;— 6&nbsp;944&nbsp;000&nbsp;₽.</p>
-        <a class="btn btn--spruce" href="ceny.html#calc">Рассчитать свой дом</a>
+        <a class="btn btn--wood" href="ceny.html#calc">Рассчитать свой дом</a>
       </div>
     </div>
   </section>
 
   <!-- Отзывы -->
-  <section class="section section--pine" aria-labelledby="reviews-title">
+  <section class="section section--raised" aria-labelledby="reviews-title">
     <div class="container">
       <div class="section-head">
         <h2 id="reviews-title">Что говорят владельцы</h2>
@@ -432,7 +406,8 @@
   </section>
 
   <!-- Заявка -->
-  <section class="section on-dark" id="order" aria-labelledby="order-title">
+  <!-- order {"title":"Рассчитаем ваш дом за&nbsp;2&nbsp;рабочих дня","text":"Оставьте телефон&nbsp;— перезвоним в&nbsp;течение часа, уточним участок и&nbsp;пришлём смету с&nbsp;фиксированной ценой."} -->
+  <section class="section section--order" id="order" aria-labelledby="order-title">
     <div class="container order">
       <div>
         <h2 id="order-title">Рассчитаем ваш дом за&nbsp;2&nbsp;рабочих дня</h2>
@@ -440,44 +415,46 @@
         <div class="order__contacts">
           <a class="order__phone" href="tel:+74950000000">+7 495 000-00-00</a>
           <p>Пн–сб, 9:00–20:00</p>
-          <p>Офис и&nbsp;выставочный дом: Троицк, Калужское шоссе, 21-й&nbsp;км</p>
+          <p>Офис и&nbsp;выставочный дом: Троицк, Калужское шоссе, <span class="nowrap">21-й&nbsp;км</span></p>
         </div>
       </div>
       <div class="order__form">
         <form class="form" data-demo-form novalidate>
           <div class="form__fields">
-              <div class="field">
-                <label class="field__label" for="order-name">Имя</label>
-                <input class="field__input" id="order-name" name="name" type="text" autocomplete="name" maxlength="60">
-              </div>
-              <div class="field">
-                <label class="field__label" for="order-phone">Телефон</label>
-                <input class="field__input" id="order-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required placeholder="+7 999 123-45-67" aria-describedby="order-phone-error">
-                <span class="field__error" id="order-phone-error"></span>
-              </div>
-              <div class="field">
-                <label class="field__label" for="order-topic">Что нужно</label>
-                <select class="field__input" id="order-topic" name="topic">
-                  <option value="raschet">Расчёт дома по проекту</option>
-                  <option value="vyezd">Выезд на участок</option>
-                  <option value="dogovor">Образец договора</option>
-                  <option value="svoy">Расчёт по моему проекту</option>
-                </select>
-              </div>
-              <input class="form__trap" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
-              <label class="check">
-                <input type="checkbox" name="consent" required aria-describedby="order-consent-error">
-                <span>Согласен на&nbsp;<a class="text-link" href="legal/consent.html">обработку персональных данных</a></span>
-              </label>
-              <span class="field__error" id="order-consent-error"></span>
-              <button class="btn btn--wood" type="submit">Получить расчёт</button>
-              <p class="form__note">Нажимая кнопку, вы соглашаетесь с&nbsp;<a class="text-link" href="legal/privacy.html">политикой обработки персональных данных</a>.</p>
+            <div class="field">
+              <label class="field__label" for="order-name">Имя</label>
+              <input class="field__input" id="order-name" name="name" type="text" autocomplete="name" maxlength="60">
+            </div>
+            <div class="field">
+              <label class="field__label" for="order-phone">Телефон</label>
+              <input class="field__input" id="order-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required placeholder="+7 999 123-45-67" aria-describedby="order-phone-error">
+              <span class="field__error" id="order-phone-error"></span>
+            </div>
+            <div class="field">
+              <label class="field__label" for="order-topic">Что нужно</label>
+              <select class="field__input" id="order-topic" name="topic">
+                <option value="raschet" selected>Расчёт дома по проекту</option>
+                <option value="vyezd">Выезд на участок</option>
+                <option value="dogovor">Образец договора</option>
+                <option value="svoy">Расчёт по моему проекту</option>
+                <option value="stroyka">Посмотреть дом на стройке</option>
+              </select>
+            </div>
+            <input class="form__trap" type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <label class="check">
+              <input type="checkbox" name="consent" required aria-describedby="order-consent-error">
+              <span>Согласен на&nbsp;<a class="text-link" href="legal/consent.html">обработку персональных данных</a></span>
+            </label>
+            <span class="field__error" id="order-consent-error"></span>
+            <button class="btn btn--wood" type="submit">Получить расчёт</button>
+            <p class="form__note">Нажимая кнопку, вы соглашаетесь с&nbsp;<a class="text-link" href="legal/privacy.html">политикой обработки персональных данных</a>.</p>
           </div>
           <p class="form__ok" role="status" tabindex="-1" hidden>Спасибо! Это демо-сайт, поэтому заявка никуда не&nbsp;ушла. На&nbsp;настоящем сайте менеджер перезвонит в&nbsp;течение часа.</p>
         </form>
       </div>
     </div>
   </section>
+<!-- /order -->
 </main>
 
 <!-- site-footer -->
@@ -497,8 +474,8 @@
           <li><a href="proekty.html">Проекты домов</a></li>
           <li><a href="tehnologiya.html">Технология</a></li>
           <li><a href="obekty.html">Объекты</a></li>
-          <li><a href="ceny.html">Цены и калькулятор</a></li>
-          <li><a href="o-kompanii.html">О компании</a></li>
+          <li><a href="ceny.html">Цены и&nbsp;калькулятор</a></li>
+          <li><a href="o-kompanii.html">О&nbsp;компании</a></li>
           <li><a href="kontakty.html">Контакты</a></li>
         </ul>
       </nav>
@@ -507,7 +484,7 @@
         <ul class="site-footer__list">
           <li><a class="site-footer__phone" href="tel:+74950000000">+7 495 000-00-00</a></li>
           <li><a href="mailto:info@severny-karkas.example">info@severny-karkas.example</a></li>
-          <li>Троицк, Калужское шоссе, 21-й км</li>
+          <li>Троицк, Калужское шоссе, <span class="nowrap">21-й&nbsp;км</span></li>
           <li>Пн–сб, 9:00–20:00</li>
         </ul>
       </div>
@@ -529,18 +506,17 @@
 </footer>
 
 <div class="mobile-bar">
-  <a class="btn btn--ghost" href="tel:+74950000000">Позвонить</a>
+  <a class="btn btn--line" href="tel:+74950000000">Позвонить</a>
   <a class="btn btn--wood" href="ceny.html#calc">Рассчитать дом</a>
 </div>
 
 <div class="cookie" data-cookie hidden>
   <p>Сайт использует cookie, чтобы считать посещения. Подробнее&nbsp;— в&nbsp;<a href="legal/cookies.html">политике cookie</a>.</p>
-  <button class="btn btn--spruce btn--sm" type="button" data-cookie-ok>Понятно</button>
+  <button class="btn btn--line btn--sm" type="button" data-cookie-ok>Понятно</button>
 </div>
 <!-- /site-footer -->
 
-
-<script src="assets/js/main.js?v=3" defer></script>
-<script src="assets/js/build.js?v=3" defer></script>
+<script src="assets/js/main.js?v=4" defer></script>
+<script src="assets/js/stages.js?v=4" defer></script>
 </body>
 </html>

@@ -1,43 +1,77 @@
-/* Страница проекта: первый экран с фасадом и характеристиками, планировки, особенности, цены. */
-.project-hero { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-12); align-items: center; }
-.project-hero__pic { display: flex; align-items: flex-end; justify-content: center; aspect-ratio: 4 / 3; background: var(--color-pine); border-bottom: 4px solid var(--color-wood); border-radius: var(--radius-m) var(--radius-m) 0 0; }
-.project-hero__pic img { width: 66%; margin-bottom: -1px; }
-.project-hero__pic img.is-tall { width: 46%; }
-.project-hero__pic img.is-wide { width: 82%; }
-.project-facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px 20px; margin-top: var(--space-6); padding: var(--space-5) 0; border-top: 1px solid var(--color-spruce-3); border-bottom: 1px solid var(--color-spruce-3); }
-.project-facts dt { font-size: var(--text-xs); color: var(--color-on-dark-muted); }
-.project-facts dd { font-weight: 500; font-size: 18px; }
-.project-hero__price { margin-top: var(--space-6); font-size: 30px; font-weight: 600; line-height: 1.1; }
-.project-hero__price span { display: block; margin-top: 4px; font-size: var(--text-s); font-weight: 400; color: var(--color-on-dark-muted); }
-.project-hero__actions { display: flex; flex-wrap: wrap; gap: var(--space-3); margin-top: var(--space-6); }
-@media (max-width: 960px) { .project-hero { grid-template-columns: minmax(0, 1fr); gap: var(--space-8); } }
-@media (max-width: 560px) { .project-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); } .project-hero__actions .btn { flex: 1 1 100%; } .project-hero__price { font-size: 26px; } }
+/* Страница проекта: первый экран с фото и характеристиками, планировки, особенности дома. */
 
-/* Планировки */
-.plans { display: grid; gap: var(--space-6); }
-.plans--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.plan { padding: var(--space-5) var(--space-5) var(--space-6); background: var(--color-paper); border: 1px solid var(--color-line); border-radius: var(--radius-m); }
-.plans--1 .plan { display: grid; grid-template-columns: minmax(0, 2fr) minmax(220px, 1fr); gap: 0 var(--space-8); align-items: start; }
-.plans--1 .plan__head { grid-column: 1 / -1; }
-.plan__head { display: flex; align-items: baseline; justify-content: space-between; gap: var(--space-3); }
-.plan__head h3 { font-size: 20px; }
-.plan__head span { color: var(--color-muted); }
-.plan__drawing { margin-top: var(--space-3); overflow-x: auto; }
-.plan__svg { width: 100%; height: auto; }
-.plans--1 .plan__svg { max-width: 760px; }
-.plan__rooms { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 0 var(--space-6); margin-top: var(--space-4); font-size: var(--text-s); }
-.plans--1 .plan__rooms { grid-template-columns: minmax(0, 1fr); margin-top: var(--space-3); }
-.plan__rooms li { display: flex; justify-content: space-between; gap: var(--space-3); padding: 6px 0; border-bottom: 1px dotted var(--color-line-strong); }
-.plan__rooms li span:last-child { color: var(--color-muted); white-space: nowrap; }
-.project-features { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--space-5); margin-top: var(--space-8); }
-.project-features li { padding: 18px 20px; border-left: 3px solid var(--color-wood); background: var(--color-paper); font-weight: 500; }
-.package__rate { margin-top: 6px; font-size: var(--text-s); color: var(--color-muted); }
-.package .package__price { font-size: 30px; }
-@media (max-width: 960px) {
-  .plans--2, .plans--1 .plan { grid-template-columns: minmax(0, 1fr); }
-  .project-features { grid-template-columns: minmax(0, 1fr); }
+/* Фото уходит за левый край страницы. Кадр 4:3, на широком экране — не выше 680 px: конёк и углы дома остаются в кадре. */
+.project-hero {
+  --bleed: max(var(--gutter), calc((100vw - var(--container)) / 2 + var(--gutter)));
+  display: grid; grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: var(--space-14); align-items: center;
 }
+.project-hero__photo { width: calc(100% + var(--bleed)); max-height: 680px; margin-left: calc(-1 * var(--bleed)); aspect-ratio: 4 / 3; }
+.project-hero h1 { font-size: clamp(36px, 3.5vw, 52px); }   /* «Селигер» — 124 м² в одну строку */
+.project-facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px 20px; margin-top: 28px; padding: 20px 0; border-top: 1px solid var(--color-line); border-bottom: 1px solid var(--color-line); }
+.project-facts dt { color: var(--color-muted); font-size: var(--text-xs); }
+.project-facts dd { line-height: 1.4; }
+.project-hero__price { margin-top: 28px; color: var(--color-wood); font: 300 44px/1.1 var(--font-serif); letter-spacing: -.02em; }
+.project-hero__price span { display: block; margin-top: 6px; color: var(--color-muted); font: 400 var(--text-s)/1.5 var(--font-base); letter-spacing: 0; }
+.project-hero__actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+@media (max-width: 960px) {
+  .page-hero--project .breadcrumbs { margin-bottom: 16px; }
+  .project-hero { grid-template-columns: minmax(0, 1fr); gap: 28px; }
+  .project-hero__photo { width: auto; margin: 0 calc(-1 * var(--gutter)); }
+}
+@media (max-width: 560px) { .project-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); } .project-hero__actions .btn { flex: 1 1 100%; } .project-hero__price { font-size: 38px; } }
+
+/* ---------- Планировки ---------- */
+.plans { display: grid; gap: var(--space-14); }
+.plans--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.plan__head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; padding-top: 18px; border-top: 1px solid var(--color-line); }
+.plan__head span { color: var(--color-muted); }
+.plan__drawing { margin-top: 12px; }
+.plan__svg { max-width: 100%; height: auto; }   /* свой размер задан в разметке: у всех домов один масштаб */
+.plan__rooms { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 28px; margin-top: 16px; font-size: var(--text-s); }
+.plan__rooms li { display: flex; justify-content: space-between; gap: 12px; padding: 8px 0; border-bottom: 1px solid var(--color-line); }
+.plan__rooms li span:last-child { color: var(--color-muted); white-space: nowrap; }
+/* Один этаж: слева чертёж, справа список помещений */
+.plans--1 .plan { display: grid; grid-template-columns: minmax(0, 8fr) minmax(0, 4fr); gap: 0 var(--space-14); align-items: start; }
+.plans--1 .plan__head { grid-column: 1 / -1; }
+.plans--1 .plan__rooms { grid-template-columns: minmax(0, 1fr); margin-top: 28px; }
+
+/* Чертёж: наружные стены — брус, остальное — светлой линией по тёмному. Классы ставит planSvg() в _tools/build.js. */
+.pl-room { fill: #1A2521; stroke: #7F8D86; stroke-width: 2; }
+.pl-room--live { fill: #2B2E24; }
+.pl-room--wet { fill: #1B2C30; }
+.pl-wall { fill: none; stroke: var(--color-wood); stroke-width: 6; }
+.pl-steps { stroke: #55645D; stroke-width: 1.5; }
+.pl-terrace { fill: #1D211A; stroke: var(--color-stage-3); stroke-width: 2; stroke-dasharray: 8 6; }
+.pl-plank { stroke: #38372A; stroke-width: 1.5; }
+.pl-void { fill: var(--color-bg); stroke: #7F8D86; stroke-width: 2; stroke-dasharray: 8 6; }
+.pl-cross { stroke: var(--color-line-strong); stroke-width: 1.5; }
+.pl-knee { stroke: var(--color-stage-3); stroke-width: 2; stroke-dasharray: 10 6; }
+.pl-dim { stroke: var(--color-muted); stroke-width: 1.5; }
+.pl-entry { fill: var(--color-wood); }
+.pl-name { fill: var(--color-text); font-weight: 500; }
+.pl-area, .pl-size { fill: #B4BEB9; }
+.pl-size { paint-order: stroke; stroke: var(--color-bg); stroke-width: 12; dominant-baseline: central; }   /* просвет в линии под размером */
+.pl-note { fill: var(--color-wood); }
+.pl-entry-text { dominant-baseline: central; }
+.pl-num { display: none; fill: var(--color-text); font-weight: 500; dominant-baseline: central; }
+.pl-num--stair { paint-order: stroke; stroke: #1A2521; stroke-width: 10; }
+
+.project-features { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0 var(--space-8); margin-top: var(--space-14); }
+.project-features li { padding: 18px 0; border-top: 1px solid var(--color-line-strong); font: 300 22px/1.35 var(--font-serif); }
+
+@media (max-width: 960px) {
+  .plans--2, .plans--1 .plan, .project-features { grid-template-columns: minmax(0, 1fr); }
+  .plans--1 .plan__rooms { margin-top: 16px; }
+}
+/* Телефон: на чертеже — номера комнат, под ним — список с теми же номерами. Буквы 13–15 px на экране при любой длине дома. */
 @media (max-width: 560px) {
-  .plan { padding: var(--space-4); }
-  /* на телефоне схема ужимается по ширине, точные площади — в списке под ней */
+  .pl-name, .pl-area { display: none; }
+  .pl-num { display: inline; }
+  .plan__svg--s text { font-size: 18px; }
+  .plan__svg--m text { font-size: 22px; }
+  .plan__svg--l text { font-size: 26px; }
+  .plan__rooms { grid-template-columns: minmax(0, 1fr); counter-reset: room; }
+  .plan__rooms li { counter-increment: room; }
+  .plan__rooms li::before { content: counter(room); flex: none; width: 20px; color: var(--color-wood); }
+  .plan__rooms li span:first-of-type { margin-right: auto; }
 }
